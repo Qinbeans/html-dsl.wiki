@@ -8,6 +8,7 @@ Feel free to submit pull requests! I want this to be a community driven project 
 
 If you want a feature, make sure to detail exactly what you want.
 
+tags: [enhancement], [help wanted?]
 * Idea
 * Premise/Purpose
 * Solution (If you don't have one, then tag it to reflect that)
@@ -16,6 +17,7 @@ If you want a feature, make sure to detail exactly what you want.
 
 Found a bug? That's cool! Please explain what the bug was.
 
+tags: [bug]
 * Problem
 * Steps to recreate
   * Images or logs would be nice
