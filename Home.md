@@ -20,6 +20,6 @@ Found a bug? That's cool! Please explain what the bug was.
 * Steps to recreate
   * Images or logs would be nice
 
-### Pull Request rules
+## Pull Request rules
 
 In a similar fashion to Issue->Features, you should state what your idea was and how it works--simpler is better.
